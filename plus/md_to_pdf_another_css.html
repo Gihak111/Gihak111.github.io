@@ -99,7 +99,10 @@
 
         .markdown-body pre code {
             display: block;
-            overflow-x: auto;
+            overflow-x: visible;
+            white-space: pre-wrap;      /* 가로 스크롤 대신 줄바꿈 (PDF/인쇄용) */
+            word-break: break-all;
+            overflow-wrap: anywhere;
             padding: 1em;
             font-size: 90%;
             background-color: #f6f8fa;
